@@ -29,12 +29,12 @@ A simple QR Code Generator project that creates QR codes for given URLs or text.
 npm install
 ```
 
-2. Run the generator:
+2.Run the generator:
 
 ```bash
 node index.js
 ```
 
-3. Check the generated QR image (e.g., `qr_img.png`) or view `Preview.jpg` for a project screenshot.
+3.Check the generated QR image (e.g., `qr_img.png`) or view `Preview.jpg` for a project screenshot.
 
 **Author:** [WailHassan](https://github.com/wailhassan)
