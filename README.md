@@ -4,6 +4,10 @@ A simple QR Code Generator project that creates QR codes for given URLs or text.
 
 **Project:** `QR Code Generator`
 
+**Preview:**
+
+![Project Preview](Preview.jpg)
+
 **Description:**
 
 - Generates QR codes from input URLs or text using a small Node.js script.
@@ -16,10 +20,6 @@ A simple QR Code Generator project that creates QR codes for given URLs or text.
 - `URL.txt`: Example input URL (or place your own URL here).
 - `qr_img.png`: Generated QR image (example output).
 - `Preview.jpg`: Project preview image used in this README.
-
-**Preview:**
-
-![Project Preview](Preview.jpg)
 
 **Usage:**
 
